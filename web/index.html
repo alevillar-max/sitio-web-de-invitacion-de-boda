@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es" class="intro-activa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F1A33">
+<script>(function(d){d.classList.add('js');try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('reducir');if(sessionStorage.getItem('boda-abierta')==='1'){d.classList.add('ya-abierta');d.classList.remove('intro-activa');}}catch(e){}})(document.documentElement);</script>
+<!--OG:INICIO (generado por scripts/construir.mjs desde js/config.js; no editar a mano)-->
+<title>Invitación a Boda · Alyah y Lautaro</title>
+<meta name="description" content="Viernes 19 de febrero de 2027 · Colonia del Sacramento. Abran el sobre y descubran todos los detalles.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Invitación a Boda · Alyah y Lautaro">
+<meta property="og:description" content="Viernes 19 de febrero de 2027 · Colonia del Sacramento. Abran el sobre y descubran todos los detalles.">
+<meta property="og:url" content="https://alyahylautaro.com/">
+<meta property="og:image" content="https://alyahylautaro.com/assets/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sobre azul marino con sello rosado y dos cisnes formando un corazón">
+<meta name="twitter:card" content="summary_large_image">
+<!--OG:FIN-->
+<link rel="preload" href="assets/fonts/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/sobre-cerrado-720.webp" as="image" imagesrcset="assets/img/sobre-cerrado-540.webp 540w, assets/img/sobre-cerrado-720.webp 720w, assets/img/sobre-cerrado-1080.webp 1080w" imagesizes="(min-width: 480px) 480px, 100vw">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="assets/img/sello.webp" type="image/webp">
+</head>
+<body>
+<a class="saltar-al-contenido" href="#contenido">Ir al contenido</a>
+
+<!-- A. Apertura -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Apertura de la invitación">
+  <div class="intro__marco">
+    <picture class="intro__poster">
+      <img id="intro-poster" src="assets/img/sobre-cerrado-720.webp"
+           srcset="assets/img/sobre-cerrado-540.webp 540w, assets/img/sobre-cerrado-720.webp 720w, assets/img/sobre-cerrado-1080.webp 1080w"
+           sizes="(min-width: 480px) 480px, 100vw" alt="Sobre azul marino cerrado con un sello de cera rosado" fetchpriority="high">
+    </picture>
+    <img class="intro__abierto" id="intro-abierto" alt="" aria-hidden="true" decoding="async"
+         data-srcset="assets/img/sobre-abierto-540.webp 540w, assets/img/sobre-abierto-720.webp 720w, assets/img/sobre-abierto-1080.webp 1080w"
+         data-src="assets/img/sobre-abierto-720.webp" sizes="(min-width: 480px) 480px, 100vw">
+    <video class="intro__video" id="intro-video" playsinline muted preload="auto" aria-hidden="true" tabindex="-1"
+           poster="assets/img/sobre-cerrado-720.webp">
+      <source src="assets/video/sobre.webm" type="video/webm">
+      <source src="assets/video/sobre.mp4" type="video/mp4">
+    </video>
+    <button class="intro__sello" id="btn-abrir" type="button" aria-label="Abrir la invitación">
+      <span class="intro__indicacion">Toca el sello para abrir</span>
+    </button>
+    <button class="intro__saltar" id="btn-saltar" type="button">Saltar</button>
+  </div>
+</div>
+
+<div class="hoja" id="contenido">
+  <main>
+    <!-- B. Portada -->
+    <section class="portada" id="portada" aria-labelledby="titulo-portada">
+      <img class="portada__fondo" src="assets/img/portada-720.webp"
+           srcset="assets/img/portada-480.webp 480w, assets/img/portada-720.webp 720w, assets/img/portada-1080.webp 1080w"
+           sizes="(min-width: 480px) 480px, 100vw" width="1080" height="1935"
+           alt="Arco de piedra con enredaderas frente a un lago brumoso, dos cisnes forman un corazón entre rosas rosadas y hortensias">
+      <canvas class="portada__petalos" id="petalos" aria-hidden="true"></canvas>
+      <p class="borrador" id="borrador" hidden></p>
+      <div class="portada__texto">
+        <h1 id="titulo-portada">
+          <span class="portada__antetitulo" data-anim="portada">Nuestra boda</span>
+          <span class="portada__fecha" data-anim="portada" data-campo="fechaCorta"></span>
+          <span class="portada__nombres">
+            <span class="caligrafia nombre" data-anim="portada" data-campo="nombre1"></span>
+            <span class="caligrafia amp" data-anim="portada">&amp;</span>
+            <span class="caligrafia nombre" data-anim="portada" data-campo="nombre2"></span>
+          </span>
+        </h1>
+        <a class="desliza" href="#invitacion" data-anim="portada">
+          <span>Desliza</span>
+          <svg viewBox="0 0 20 34" width="14" height="24" aria-hidden="true"><path d="M10 1v30M3 24l7 8 7-8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- C. Invitación -->
+    <section class="seccion invitacion" id="invitacion" aria-labelledby="titulo-invitacion">
+      <img class="invitacion__flores" src="assets/img/flores-transicion-480.webp"
+           srcset="assets/img/flores-transicion-480.webp 480w, assets/img/flores-transicion-960.webp 960w"
+           sizes="(min-width: 480px) 480px, 100vw" alt="" loading="lazy" decoding="async" width="960" height="504">
+      <div class="fotos" id="fotos" role="region" aria-roledescription="carrusel" aria-label="Nuestras fotos">
+        <div class="fotos__marco">
+          <div class="fotos__pista" id="fotos-pista" tabindex="0"></div>
+        </div>
+        <div class="fotos__puntos" id="fotos-puntos"></div>
+      </div>
+      <h2 class="caligrafia invitacion__nombres" id="titulo-invitacion" data-reveal><span data-campo="nombre1"></span> &amp; <span data-campo="nombre2"></span></h2>
+      <p class="invitacion__texto" data-reveal data-campo="fraseInvitacion"></p>
+      <p class="invitacion__fecha" data-reveal data-campo="fechaLarga"></p>
+    </section>
+
+    <!-- E. Cuenta atrás -->
+    <section class="seccion banda banda--rosa" id="cuenta" aria-labelledby="titulo-cuenta">
+      <img class="rasgado rasgado--arriba" src="assets/img/rasgado-2.webp" alt="" loading="lazy" width="960" height="209">
+      <h2 class="titulo-seccion caligrafia" id="titulo-cuenta" data-reveal>La celebración comienza en</h2>
+      <div class="cuenta" id="cuenta-atras" data-reveal>
+        <div class="cuenta__bloque"><span class="cuenta__num" data-u="d" aria-hidden="true"></span><span class="cuenta__ud">Días</span></div>
+        <div class="cuenta__bloque"><span class="cuenta__num" data-u="h" aria-hidden="true"></span><span class="cuenta__ud">Horas</span></div>
+        <div class="cuenta__bloque"><span class="cuenta__num" data-u="m" aria-hidden="true"></span><span class="cuenta__ud">Minutos</span></div>
+        <div class="cuenta__bloque"><span class="cuenta__num" data-u="s" aria-hidden="true"></span><span class="cuenta__ud">Segundos</span></div>
+        <p class="sr-only" id="cuenta-lectores"></p>
+      </div>
+      <p class="cuenta__mensaje caligrafia" id="cuenta-mensaje" hidden></p>
+      <img class="rasgado rasgado--abajo" src="assets/img/rasgado-2.webp" alt="" loading="lazy" width="960" height="209">
+    </section>
+
+    <!-- F. Programa -->
+    <section class="seccion programa" id="programa" aria-labelledby="titulo-programa">
+      <h2 class="titulo-seccion titulo-adornado caligrafia" id="titulo-programa" data-reveal>
+        <svg class="adorno" viewBox="0 0 60 16" aria-hidden="true"><path d="M58 8C46 8 40 2 32 4c-6 1.5-5 9 1 8 4-.7 3-6-2-5C24 8 14 14 2 8" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+        <span>Programa del día</span>
+        <svg class="adorno adorno--espejo" viewBox="0 0 60 16" aria-hidden="true"><path d="M58 8C46 8 40 2 32 4c-6 1.5-5 9 1 8 4-.7 3-6-2-5C24 8 14 14 2 8" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </h2>
+      <div class="linea-tiempo" id="linea-tiempo">
+        <span class="linea-tiempo__linea" aria-hidden="true"></span>
+        <img class="linea-tiempo__rosa" id="rosa" src="assets/img/rosa-96.webp" srcset="assets/img/rosa-96.webp 1x, assets/img/rosa-192.webp 2x" alt="" width="48" height="48" loading="lazy">
+        <ol class="linea-tiempo__lista" id="lista-programa"></ol>
+      </div>
+      <div class="sorpresa" id="programa-sorpresa" hidden>
+        <img class="sorpresa__rosa" src="assets/img/rosa-192.webp" alt="" width="84" height="84" loading="lazy" data-reveal>
+        <p class="caligrafia sorpresa__titulo" id="sorpresa-titulo" data-reveal></p>
+        <p class="sorpresa__texto" id="sorpresa-texto" data-reveal></p>
+      </div>
+    </section>
+
+    <!-- G. Ubicación -->
+    <section class="seccion banda banda--azul ubicacion" id="ubicacion" aria-labelledby="titulo-ubicacion">
+      <img class="rasgado rasgado--arriba" src="assets/img/rasgado-3.webp" alt="" loading="lazy" width="960" height="196">
+      <img class="petalo-deco petalo-deco--1" src="assets/img/petalo-2.webp" alt="" loading="lazy" width="200" height="150">
+      <img class="petalo-deco petalo-deco--2" src="assets/img/petalo-4.webp" alt="" loading="lazy" width="200" height="150">
+      <img class="petalo-deco petalo-deco--3" src="assets/img/petalo-3.webp" alt="" loading="lazy" width="200" height="150">
+      <h2 class="titulo-seccion caligrafia" id="titulo-ubicacion" data-reveal>Ubicación</h2>
+      <svg class="adorno-mini" viewBox="0 0 80 12" aria-hidden="true" data-reveal><path d="M2 6h30M48 6h30" stroke="currentColor" stroke-width=".8"/><path d="M40 1l5 5-5 5-5-5z" fill="none" stroke="currentColor" stroke-width=".8"/></svg>
+      <p class="ubicacion__fecha" data-reveal data-campo="fechaLarga"></p>
+      <div class="lugares" id="lugares"></div>
+      <div class="ubicacion__ilustracion">
+        <img id="img-lugar" src="assets/img/lugar-480.webp" srcset="assets/img/lugar-480.webp 480w, assets/img/lugar-960.webp 960w"
+             sizes="(min-width: 480px) 480px, 100vw" alt="" loading="lazy" decoding="async" width="960" height="717">
+      </div>
+      <img class="rasgado rasgado--abajo" src="assets/img/rasgado-3.webp" alt="" loading="lazy" width="960" height="196">
+    </section>
+
+    <!-- Código de vestimenta -->
+    <section class="seccion vestimenta" id="vestimenta" aria-labelledby="titulo-vestimenta">
+      <p class="antetitulo" data-reveal>Código de vestimenta</p>
+      <img class="vestimenta__icono" src="assets/img/vestimenta-180.webp" srcset="assets/img/vestimenta-180.webp 1x, assets/img/vestimenta-360.webp 2x"
+           alt="Siluetas de un caballero de traje y una dama con vestido largo de noche" width="126" height="180" loading="lazy" data-reveal>
+      <h2 class="caligrafia vestimenta__estilo" id="titulo-vestimenta" data-reveal data-campo="vestimentaEstilo"></h2>
+      <svg class="adorno-mini" viewBox="0 0 80 12" aria-hidden="true" data-reveal><path d="M2 6h30M48 6h30" stroke="currentColor" stroke-width=".8"/><path d="M40 1l5 5-5 5-5-5z" fill="none" stroke="currentColor" stroke-width=".8"/></svg>
+      <p class="vestimenta__texto" data-reveal>Por favor, evita estos colores:</p>
+      <ul class="vestimenta__colores" id="vestimenta-colores" data-reveal></ul>
+      <aside class="vestimenta__consejo" id="vestimenta-consejo" data-reveal>
+        <p class="vestimenta__consejo-titulo caligrafia" id="consejo-titulo"></p>
+        <p class="vestimenta__consejo-texto" id="consejo-texto"></p>
+      </aside>
+    </section>
+
+    <!-- Playlist: la canción viaja con la confirmación -->
+    <section class="seccion banda banda--rosa cancion" id="cancion" aria-labelledby="titulo-cancion">
+      <img class="rasgado rasgado--arriba" src="assets/img/rasgado-2.webp" alt="" loading="lazy" width="960" height="209">
+      <p class="antetitulo" data-reveal>La playlist</p>
+      <h2 class="titulo-doble" id="titulo-cancion" data-reveal><span>Tu canción</span> <span class="caligrafia">en nuestra fiesta</span></h2>
+      <img class="cancion__vinilo" src="assets/img/vinilo-240.webp" srcset="assets/img/vinilo-240.webp 1x, assets/img/vinilo-480.webp 2x"
+           alt="Disco de vinilo azul marino con etiqueta rosada" width="240" height="240" loading="lazy" data-reveal>
+      <p class="cancion__texto" data-reveal>Cuéntanos qué canción no puede faltar para ti. Pasaremos una por persona.</p>
+      <div class="campo cancion__campo" data-reveal>
+        <label class="sr-only" for="f-cancion">Canción y artista</label>
+        <input id="f-cancion" name="cancion" type="text" form="form-asistencia" maxlength="120" placeholder="Canción y artista" aria-describedby="cancion-nota">
+      </div>
+      <p class="cancion__nota" id="cancion-nota" data-reveal>Se envía junto con tu confirmación, más abajo.</p>
+      <img class="rasgado rasgado--abajo" src="assets/img/rasgado-2.webp" alt="" loading="lazy" width="960" height="209">
+    </section>
+
+    <!-- H. Confirmación -->
+    <section class="seccion asistencia" id="asistencia" aria-labelledby="titulo-asistencia">
+      <h2 class="titulo-seccion caligrafia" id="titulo-asistencia" data-reveal>Confirma tu asistencia</h2>
+      <p class="asistencia__limite" data-reveal data-campo="textoLimite"></p>
+      <p class="aviso-demo" id="aviso-demo" hidden>Modo demostración: todavía no hay un número de WhatsApp configurado, así que el formulario no envía nada.</p>
+      <form class="formulario" id="form-asistencia" novalidate data-reveal>
+        <div class="campo">
+          <label for="f-nombre">Nombre y apellido</label>
+          <input id="f-nombre" name="nombre" type="text" autocomplete="name" required maxlength="80" aria-describedby="e-nombre">
+          <p class="campo__error" id="e-nombre" aria-live="polite"></p>
+        </div>
+        <fieldset class="campo">
+          <legend>¿Vas a venir?</legend>
+          <div class="opciones">
+            <label class="opcion"><input type="radio" name="asiste" value="si" required aria-describedby="e-asiste"> <span>Sí, ¡ahí estaré!</span></label>
+            <label class="opcion"><input type="radio" name="asiste" value="no"> <span>No podré ir</span></label>
+          </div>
+          <p class="campo__error" id="e-asiste" aria-live="polite"></p>
+        </fieldset>
+        <div class="campo" id="campo-acomp">
+          <label for="f-acomp">Nombres de tus acompañantes</label>
+          <textarea id="f-acomp" name="acompanantes" rows="2" maxlength="300" placeholder="Opcional: un nombre por línea o separados por comas" aria-describedby="ayuda-acomp"></textarea>
+          <p class="campo__ayuda" id="ayuda-acomp">Solo quienes estén incluidos en tu invitación.</p>
+        </div>
+        <div class="campo">
+          <label for="f-alergias">Alergias o restricciones alimentarias</label>
+          <input id="f-alergias" name="alergias" type="text" maxlength="160" placeholder="Opcional">
+        </div>
+        <p class="cancion-eco" id="cancion-eco"></p>
+        <p class="envio__titulo">Enviar por WhatsApp a</p>
+        <div class="envio" data-envio></div>
+        <div class="estado" id="estado-envio" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <!-- Regalo -->
+    <section class="seccion banda banda--rosa2 regalo" id="regalo" aria-labelledby="titulo-regalo">
+      <img class="rasgado rasgado--arriba" src="assets/img/rasgado-1.webp" alt="" loading="lazy" width="960" height="205">
+      <p class="antetitulo" data-reveal>Regalo</p>
+      <h2 class="titulo-doble" id="titulo-regalo" data-reveal><span>Tu presencia</span> <span class="caligrafia">es nuestro regalo</span></h2>
+      <p class="regalo__texto" data-reveal>Tu presencia es lo más importante. Si además deseas hacernos un obsequio, puedes dejarlo en esta cuenta:</p>
+      <dl class="regalo__datos" id="regalo-datos" data-reveal></dl>
+      <p class="regalo__estado" id="regalo-estado" role="status" aria-live="polite"></p>
+      <img class="rasgado rasgado--abajo" src="assets/img/rasgado-1.webp" alt="" loading="lazy" width="960" height="205">
+    </section>
+
+    <!-- Cierre -->
+    <section class="seccion cierre" id="cierre" aria-labelledby="titulo-cierre">
+      <button class="boton" type="button" id="btn-calendario" data-reveal hidden>Añadir al calendario</button>
+      <img class="cierre__sello" src="assets/img/sello.webp" alt="" width="160" height="160" loading="lazy" data-reveal>
+      <h2 class="caligrafia cierre__titulo" id="titulo-cierre" data-reveal data-campo="despedida"></h2>
+      <p class="cierre__firma" data-reveal><span data-campo="nombre1"></span> &amp; <span data-campo="nombre2"></span> · <span data-campo="fechaCorta"></span></p>
+      <button class="enlace-discreto" type="button" id="btn-repetir">Ver de nuevo la apertura</button>
+    </section>
+  </main>
+</div>
+
+<button class="musica" id="btn-musica" type="button" aria-label="Pausar la música" aria-pressed="true" hidden>
+  <svg class="musica__pausa" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z" fill="currentColor"/></svg>
+  <svg class="musica__play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+</button>
+
+<script src="js/config.js"></script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

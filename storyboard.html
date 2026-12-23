@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Storyboard · Invitación Alyah & Lautaro</title>
+<style>
+@font-face{font-family:"Pinyon Script";src:url(src/assets/fonts/pinyon-script.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(src/assets/fonts/cormorant-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(src/assets/fonts/cormorant-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--navy:#1B2A4A;--navy-d:#0F1A33;--pink:#E8B4C0;--wax:#F2C6D0;--paper:#FBEDEF;--gold:#D9B98A;--light:#FFE3B0}
+*{box-sizing:border-box}
+body{margin:0;background:#EAD9DE;color:var(--navy);font:18px/1.45 "Cormorant Garamond",Georgia,serif}
+header{padding:32px 20px 8px;text-align:center}
+h1{font:400 3rem/1 "Pinyon Script",cursive;margin:0}
+.lead{max-width:760px;margin:10px auto;font-size:1.05rem}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0}
+.sw{display:flex;align-items:center;gap:6px;font-size:.85rem}
+.sw i{width:26px;height:26px;border-radius:50%;border:1px solid #0002;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:20px;max-width:1400px;margin:auto}
+.card{background:var(--paper);border-radius:14px;overflow:hidden;box-shadow:0 6px 24px #1B2A4A22;display:flex;flex-direction:column}
+.frame{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.num{position:absolute;top:10px;left:10px;background:var(--navy);color:#fff;border-radius:20px;padding:2px 10px;font-weight:600;font-size:.85rem;z-index:3}
+.dur{position:absolute;top:10px;right:10px;background:#fffd;color:var(--navy);border-radius:20px;padding:2px 10px;font-size:.85rem;z-index:3}
+.body{padding:14px 16px 18px}
+.body h2{font:400 1.9rem/1.1 "Pinyon Script",cursive;margin:0 0 6px}
+.body p{margin:4px 0}
+.body b{font-weight:600}
+.txt{background:#fff8;border-left:3px solid var(--pink);padding:6px 10px;margin-top:8px;font-style:italic}
+.todo{color:#A0304A;font-weight:600}
+/* overlays */
+.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;z-index:2}
+.paper{background:var(--paper)}
+.hint{position:absolute;bottom:12%;left:0;right:0;text-align:center;color:#fff;font-size:1rem;letter-spacing:.05em}
+.hint span{border:1px solid #fff8;border-radius:30px;padding:6px 16px;background:#0004}
+.skip{position:absolute;top:10px;right:10px;color:#fff;font-size:.8rem;opacity:.8}
+.glow{position:absolute;left:50%;top:50%;width:110px;height:110px;margin:-55px;border-radius:50%;box-shadow:0 0 30px 10px #FFE3B0aa,inset 0 0 18px #fff8}
+.cover-t{padding-top:20%;}
+.cover-t small{letter-spacing:.25em;text-transform:uppercase;font-size:.8rem}
+.cover-t .d{font-size:1.2rem;letter-spacing:.2em;margin:4px 0 8px}
+.names{font:400 3.2rem/0.95 "Pinyon Script",cursive;color:var(--navy)}
+.amp{font:400 2rem/1 "Pinyon Script",cursive;color:#B4768A}
+.slide{margin-top:8px;font-size:.85rem;letter-spacing:.15em}
+.mini{padding:22px 18px;font-size:.95rem;width:100%}
+.mini h3{font:400 2rem/1 "Pinyon Script",cursive;margin:10px 0 14px}
+.cd{display:flex;justify-content:center;gap:12px;font-variant-numeric:tabular-nums}
+.cd div{display:flex;flex-direction:column}
+.cd b{font-size:2.1rem;font-weight:400}
+.cd small{font-size:.75rem;letter-spacing:.1em}
+.prog{position:relative;margin:0 auto;width:90%}
+.prog .line{position:absolute;left:50%;top:10px;bottom:10px;width:1px;background:var(--navy)}
+.row{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;height:46px}
+.row .h{text-align:right;font-size:1.25rem}
+.row .a{text-align:left}
+.row i{width:8px;height:8px;background:var(--navy);transform:rotate(45deg);justify-self:center}
+.frame img.rose{position:absolute;left:50%;width:46px;height:auto;margin-left:-23px;mix-blend-mode:multiply;transform:rotate(-8deg)}
+.btn{display:inline-block;margin-top:10px;background:var(--navy);color:#fff;border-radius:30px;padding:7px 20px;font-size:.9rem;letter-spacing:.08em}
+.field{background:#fff;border:1px solid #1B2A4A44;border-radius:6px;padding:6px 8px;margin:5px 0;text-align:left;font-size:.85rem;color:#1B2A4A99}
+.music{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:.8rem;z-index:4}
+.wash{mix-blend-mode:multiply}
+footer{text-align:center;padding:24px 20px 50px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Alyah &amp; Lautaro</h1>
+  <p class="lead">Storyboard de la invitación web · viernes 19 de febrero de 2027, 16:30 (hora de Uruguay) · El Fogón del Pastel, Colonia del Sacramento.<br>
+  Una viñeta por escena, en orden de aparición. Las imágenes son las ya generadas con <b>nano-banana-2</b>; el vídeo del sobre (Kling v3) se generará <b>después</b> de tu aprobación.</p>
+  <div class="swatches">
+    <span class="sw"><i style="background:#0F1A33"></i>Sobre #0F1A33</span>
+    <span class="sw"><i style="background:#1B2A4A"></i>Marino / textos #1B2A4A</span>
+    <span class="sw"><i style="background:#E8B4C0"></i>Solapa abierta #E8B4C0</span>
+    <span class="sw"><i style="background:#F2C6D0"></i>Cera #F2C6D0</span>
+    <span class="sw"><i style="background:#FBEDEF"></i>Papel #FBEDEF</span>
+    <span class="sw"><i style="background:#D9B98A"></i>Dorado #D9B98A</span>
+    <span class="sw"><i style="background:#FFE3B0"></i>Luz #FFE3B0</span>
+  </div>
+  <p>Prueba tipográfica: <span style="font-family:'Pinyon Script';font-size:1.8rem">Alyah &amp; Lautaro · ¡Qué alegría! ¿Vienes? ñ á é í ó ú ü</span> · <span>Cormorant: ¡Bienvenida! ¿Confirmás? ñ á é í ó ú ü 0123456789</span></p>
+</header>
+
+<main class="grid">
+
+<article class="card">
+  <div class="frame"><img src="storyboard-img/sobre-cerrado.webp" alt="Sobre azul marino cerrado con sello rosado">
+    <span class="num">1</span><span class="dur">Pantalla inicial · espera</span>
+    <span class="skip">Saltar</span>
+    <div class="hint"><span>Toca el sello para abrir</span></div></div>
+  <div class="body"><h2>El sobre</h2>
+    <p><b>Se ve:</b> sobre marino con relieve floral, filos dorados y sello rosado «A·L», a pantalla completa (100svh, sin scroll).</p>
+    <p><b>Se mueve:</b> la indicación late muy suavemente. Botón «Saltar» discreto arriba.</p>
+    <div class="txt">«Toca el sello para abrir» · «Saltar»</div></div>
+</article>
+
+<article class="card">
+  <div class="frame"><img src="storyboard-img/sobre-cerrado.webp" alt=""><div class="glow"></div>
+    <span class="num">2</span><span class="dur">0,0 – 2,5 s</span></div>
+  <div class="body"><h2>El toque</h2>
+    <p><b>Se ve:</b> el sobre en reposo; arranca el vídeo y, en ese mismo gesto, la música («Can't Help Falling in Love»).</p>
+    <p><b>Se mueve:</b> 1,5–2,5 s un brillo cálido recorre el borde del sello. La indicación desaparece.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame"><img src="storyboard-img/sobre-cerrado.webp" alt="" style="filter:sepia(.5) brightness(1.15) saturate(1.4)">
+    <span class="num">3</span><span class="dur">2,5 – 4,2 s</span></div>
+  <div class="body"><h2>Las flores se encienden</h2>
+    <p><b>Se mueve:</b> desde la altura del sello, las rosas y peonías en relieve se iluminan en dorado cobrizo hacia los bordes; luego la luz baja y se apaga.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame"><img src="storyboard-img/sobre-abierto.webp" alt="Sobre abierto con solapa rosada y luz dorada">
+    <span class="num">4</span><span class="dur">4,2 – 6,2 s</span></div>
+  <div class="body"><h2>La solapa se abre</h2>
+    <p><b>Se mueve:</b> la solapa superior pasa de marino a rosado pastel y se abre en V; el sello sube; asoman hojas doradas. 5,5–6,2 s: núcleo de luz blanca con rayos y halo cálido.</p>
+    <p><b>Imagen:</b> será el último fotograma del vídeo.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame"><img src="storyboard-img/sobre-abierto.webp" alt="">
+    <img src="storyboard-img/portada.webp" alt="" style="position:absolute;inset:0;opacity:.5">
+    <span class="num">5</span><span class="dur">6,2 – 8,0 s</span></div>
+  <div class="body"><h2>Líneas de oro y fundido</h2>
+    <p><b>Se mueve:</b> las flores reaparecen como líneas doradas luminosas. ~0,8 s antes del final el vídeo funde a opacidad 0 y deja ver la portada, ya renderizada debajo. El vídeo se retira y se activa el scroll. Aparece el botón de música.</p>
+    <p><b>Fallback</b> (vídeo falla o tarda &gt; 4 s): fundido GSAP sobre cerrado → abierto → portada.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame"><img src="storyboard-img/portada.webp" alt="Arco de piedra, lago con cisnes y rosas pastel">
+    <div class="ov cover-t"><small>Nuestra boda</small><div class="d">19.02.27</div>
+      <div class="names">Alyah</div><div class="amp">&amp;</div><div class="names">Lautaro</div>
+      <div class="slide">Desliza<br>↓</div></div>
+    <span class="music">❚❚</span>
+    <span class="num">6</span><span class="dur">Portada · ~1,2 s entrada</span></div>
+  <div class="body"><h2>Portada</h2>
+    <p><b>Se mueve:</b> los textos entran escalonados; 15–25 pétalos pequeños flotan (canvas); la flecha oscila. Aviso de borrador visible mientras queden TODO.</p>
+    <div class="txt">«Nuestra boda» · «19.02.27» · «Alyah & Lautaro» · «Desliza»</div></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><img class="wash" src="storyboard-img/flores-transicion.webp" alt="" style="height:auto;position:absolute;top:0">
+    <div class="ov" style="justify-content:center;padding:0 24px"><div class="mini">
+      <div class="names" style="font-size:2.6rem">Alyah &amp; Lautaro</div>
+      <p>los invitamos a celebrar con nosotros<br>este día tan especial</p>
+      <p style="letter-spacing:.2em">VIERNES · 19 · FEBRERO · 2027</p></div></div>
+    <span class="num">7</span><span class="dur">Scroll</span></div>
+  <div class="body"><h2>Invitación</h2>
+    <p><b>Se mueve:</b> la guirnalda cuelga del borde de la portada con leve parallax; el texto aparece en cascada (opacidad + 20 px).</p>
+    <div class="txt">«Alyah & Lautaro los invitamos a celebrar con nosotros este día tan especial»</div></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><img class="wash" src="storyboard-img/papel-rasgado.webp" alt="" style="object-fit:contain">
+    <span class="num">8</span><span class="dur">Entre secciones</span></div>
+  <div class="body"><h2>Separadores</h2>
+    <p><b>Se ve:</b> bordes de papel rasgado acuarelado (rosa, rosa empolvado, azul) que cosen cada sección: una sola hoja continua, sin tarjetas. Fondo con textura de papel rosado.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><div class="ov" style="justify-content:center"><div class="mini">
+      <h3>La celebración comienza en</h3>
+      <div class="cd"><div><b>83</b><small>Días</small></div><div><b>18</b><small>Horas</small></div><div><b>42</b><small>Minutos</small></div><div><b>07</b><small>Segundos</small></div></div></div></div>
+    <span class="num">9</span><span class="dur">Scroll · tiempo real</span></div>
+  <div class="body"><h2>Cuenta atrás</h2>
+    <p><b>Se mueve:</b> cada dígito que cambia sale hacia arriba y entra desde abajo con leve desenfoque (&lt; 300 ms). Calculada contra 19/02/2027 16:30 UTC−3.</p>
+    <p>Al llegar a cero: «¡Hoy es el gran día!»; después: «¡Gracias por celebrar con nosotros!».</p></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><div class="ov" style="justify-content:center"><div class="mini">
+      <h3>〜 Programa del día 〜</h3>
+      <div class="prog"><span class="line"></span>
+        <img class="rose" src="storyboard-img/rosa.webp" alt="" style="top:52px">
+        <div class="row"><span class="h">16:30</span><i></i><span class="a">Bienvenida</span></div>
+        <div class="row"><span class="h">17:30</span><i></i><span class="a">Ceremonia</span></div>
+        <div class="row"><span class="h">18:30</span><i></i><span class="a">Cóctel</span></div>
+        <div class="row"><span class="h">19:30</span><i></i><span class="a">Cena</span></div>
+        <div class="row"><span class="h">20:30</span><i></i><span class="a">Fiesta</span></div>
+      </div></div></div>
+    <span class="num">10</span><span class="dur">Ligado al scroll</span></div>
+  <div class="body"><h2>Programa del día</h2>
+    <p><b>Se mueve:</b> la rosa baja por la línea con el scroll (ScrollTrigger + scrub), del primer al último rombo, girando levemente.</p>
+    <p>Actos como en la referencia, en horas a partir de tu bienvenida.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><img class="wash" src="storyboard-img/petalos.webp" alt="" style="position:absolute;width:30%;height:auto;left:-6%;top:20%;transform:rotate(-20deg)">
+    <img class="wash" src="storyboard-img/petalos.webp" alt="" style="position:absolute;width:30%;height:auto;right:-8%;top:8%;transform:rotate(25deg)">
+    <div class="ov" style="padding-top:10%"><div class="mini">
+      <h3>Ubicación</h3>
+      <p style="font-size:1.2rem;font-weight:600">El Fogón del Pastel</p>
+      <p>Viernes 19.02.27 · 16:30</p>
+      <p>Las Calandrias 585, Colonia del Sacramento</p>
+      <span class="btn">Cómo llegar</span></div></div>
+    <img class="wash" src="storyboard-img/lugar.webp" alt="" style="position:absolute;bottom:0;height:auto">
+    <span class="num">11</span><span class="dur">Scroll</span></div>
+  <div class="body"><h2>Ubicación</h2>
+    <p><b>Se mueve:</b> pétalos dorados a los lados con parallax y balanceo; la ilustración sube desde abajo. «Cómo llegar» abre tu enlace de Google Maps.</p>
+    <p class="todo">TODO: ilustración de un edificio genérico (no tengo foto del lugar). Si me mandas una, la rehago.</p></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><div class="ov" style="justify-content:center"><div class="mini">
+      <h3>Confirmá tu asistencia</h3>
+      <div class="field">Nombre y apellido</div><div class="field">¿Vas a venir? ◉ Sí ○ No</div>
+      <div class="field">Acompañantes</div><div class="field">Alergias o restricciones</div><div class="field">Mensaje para los novios</div>
+      <span class="btn">Enviar por WhatsApp</span>
+      <p style="font-size:.8rem">Confirmar antes del <span class="todo">[fecha TODO]</span></p></div></div>
+    <span class="num">12</span><span class="dur">Scroll</span></div>
+  <div class="body"><h2>Confirmación</h2>
+    <p><b>Funciona:</b> valida los campos y abre WhatsApp con el mensaje ya redactado hacia vuestro número.</p>
+    <p class="todo">TODO: número de WhatsApp y fecha límite. Mientras falten, modo demostración visible (no finge enviar).</p></div>
+</article>
+
+<article class="card">
+  <div class="frame paper"><div class="ov" style="justify-content:center"><div class="mini">
+      <span class="btn">Añadir al calendario</span>
+      <div style="margin:40px auto 10px;width:90px;height:90px;border-radius:50%;background:var(--wax);display:grid;place-items:center;font:2.4rem 'Pinyon Script';box-shadow:inset 0 -4px 10px #0001">A·L</div>
+      <div class="names" style="font-size:2.4rem">¡Los esperamos!</div>
+      <p>Alyah &amp; Lautaro · 19.02.27</p></div></div>
+    <span class="music">❚❚</span>
+    <span class="num">13</span><span class="dur">Final</span></div>
+  <div class="body"><h2>Calendario y cierre</h2>
+    <p><b>Funciona:</b> descarga un .ics generado desde la configuración (16:30 hora de Uruguay). Cierre breve con el monograma y acción discreta «Ver de nuevo la apertura».</p>
+    <p><b>Música:</b> botón circular marino abajo a la derecha, recuerda la preferencia y se pausa si la pestaña se oculta.</p></div>
+</article>
+
+</main>
+<footer>
+  <p><b>Pendiente de generar tras tu aprobación:</b> vídeo del sobre (Kling v3 pro, 8 s, sobre cerrado → sobre abierto) e imagen para compartir 1200×630.</p>
+  <p>¿Lo apruebas tal cual, o quieres cambiar algo?</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# ZIP generados por scripts/empaquetar.py (se vuelven a crear cuando hace falta)
+*.zip
+# Varios
+.env
+.env.*
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
