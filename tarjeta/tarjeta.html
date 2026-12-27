@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Pinyon;src:url(../web/assets/fonts/pinyon-script.woff2)}
+@font-face{font-family:Cormorant;src:url(../web/assets/fonts/cormorant-400.woff2);font-weight:400}
+@font-face{font-family:Cormorant;src:url(../web/assets/fonts/cormorant-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:Cormorant;src:url(../web/assets/fonts/cormorant-500.woff2);font-weight:500}
+@font-face{font-family:Cormorant;src:url(../web/assets/fonts/cormorant-600.woff2);font-weight:600}
+:root{--marino:#1B2A4A;--marino-suave:#3A4A6B;--rosa:#C98A9B;--dorado:#C9A56E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1860px}
+body{font-family:Cormorant,serif;color:var(--marino);background:#FBEDEF url(../web/assets/img/textura-papel.webp) center/600px repeat;position:relative;overflow:hidden;text-align:center}
+.marco{position:absolute;inset:34px;border:1.5px solid rgba(201,165,110,.75);border-radius:28px}
+.marco::after{content:"";position:absolute;inset:12px;border:1px solid rgba(201,165,110,.4);border-radius:20px}
+.flores{position:absolute;top:-200px;left:-40px;width:1160px;mix-blend-mode:multiply}
+.flores.abajo{top:auto;bottom:-300px;transform:rotate(180deg);opacity:.95}
+.contenido{position:absolute;top:380px;left:110px;right:110px}
+.ante{font-weight:500;letter-spacing:.42em;font-size:30px;text-transform:uppercase;color:var(--marino-suave)}
+.nombres{font-family:Pinyon;font-size:150px;line-height:1.05;margin:18px 0 6px;font-weight:400}
+.nombres .y{font-size:96px;color:var(--rosa);margin:0 10px}
+.frase{font-size:40px;line-height:1.35;font-style:italic;color:var(--marino-suave)}
+.adorno{display:block;margin:34px auto;width:260px;color:var(--dorado)}
+.fecha{font-weight:600;letter-spacing:.2em;font-size:40px;text-transform:uppercase}
+.bloques{display:flex;gap:36px;margin-top:46px}
+.bloque{flex:1;background:rgba(255,255,255,.5);border:1.5px solid rgba(201,165,110,.6);border-radius:22px;padding:30px 26px 32px}
+.bloque h3{font-weight:500;letter-spacing:.3em;font-size:24px;text-transform:uppercase;color:var(--marino-suave);margin-bottom:12px}
+.bloque .grande{font-family:Pinyon;font-size:62px;line-height:1.1;margin:4px 0 12px}
+.bloque p{font-size:27px;line-height:1.35}
+.icono{width:110px;display:block;margin:0 auto 2px;mix-blend-mode:multiply}
+.colores{display:flex;justify-content:center;gap:22px;margin-top:14px}
+.colores span{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:22px}
+.colores i{width:54px;height:54px;border-radius:50%;border:1.5px solid rgba(27,42,74,.35);position:relative;overflow:hidden}
+.colores i::after{content:"";position:absolute;left:50%;top:-6px;bottom:-6px;width:3px;background:#B05A72;transform:rotate(45deg);box-shadow:0 0 0 1.5px #fff}
+.wsp{margin-top:16px;font-size:27px;line-height:1.5}
+.wsp b{font-weight:600}
+.detalles{margin-top:52px;font-size:36px;line-height:1.4;font-style:italic}
+.detalles strong{font-style:normal;font-weight:600}
+.sello{position:absolute;left:50%;bottom:170px;width:140px;transform:translateX(-50%);filter:drop-shadow(0 6px 10px rgba(15,26,51,.25))}
+</style></head><body>
+<img class="flores" src="../web/assets/img/flores-transicion-960.webp" alt="">
+<img class="flores abajo" src="../web/assets/img/flores-transicion-960.webp" alt="">
+<div class="marco"></div>
+<div class="contenido">
+  <p class="ante">Nuestra boda</p>
+  <h1 class="nombres">Alyah<span class="y">&amp;</span>Lautaro</h1>
+  <p class="frase">los invitamos a celebrar con nosotros<br>este día tan especial</p>
+  <svg class="adorno" viewBox="0 0 260 20"><path d="M0 10h108M152 10h108" stroke="currentColor" stroke-width="1.5"/><path d="M130 2l8 8-8 8-8-8z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  <p class="fecha">Viernes · 19 de febrero de 2027</p>
+  <div class="bloques">
+    <div class="bloque">
+      <h3>Vestimenta</h3>
+      <img class="icono" src="../web/assets/img/vestimenta-360.webp" alt="">
+      <p class="grande">Formal elegante</p>
+      <p>Por favor, evita estos colores:</p>
+      <div class="colores">
+        <span><i style="background:#1B2A4A"></i>Azul marino</span>
+        <span><i style="background:#F2C6D0"></i>Rosado pastel</span>
+        <span><i style="background:#FFFFFF"></i>Blanco</span>
+      </div>
+    </div>
+    <div class="bloque">
+      <h3>Confirmación</h3>
+      <p class="grande">Antes del<br>19 de enero</p>
+      <p>Confírmanos por WhatsApp a:</p>
+      <p class="wsp"><b>Alyah</b> · 091 714 657<br><b>Lautaro</b> · 091 737 033</p>
+    </div>
+  </div>
+  <p class="detalles">Al confirmar, te enviaremos<br><strong>todos los detalles del gran día.</strong></p>
+</div>
+<img class="sello" src="../web/assets/img/sello.webp" alt="">
+</body></html>
